@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PokéMath — Jon Tidd</title>
+<meta name="description" content="A Pokémon battle where the hit only lands if the math is right. Mason and Miles, one question at a time.">
+<meta property="og:title" content="PokéMath">
+<meta property="og:description" content="Answer the question, land the hit. A family battle game for Mason and Miles.">
+<meta property="og:image" content="https://jontidd.com/pokemath/shots/attack.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#08090d;color:#e4e4e7;line-height:1.7}
+a{color:#f0b429;text-decoration:none}
+a:hover{color:#ffd27a}
+img{display:block;max-width:100%;height:auto}
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:16px 32px;display:flex;align-items:center;justify-content:space-between;
+  background:rgba(8,9,13,.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(255,255,255,.04);
+}
+.logo{font-size:16px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo a{color:inherit}
+.logo .dot{width:8px;height:8px;border-radius:50%;background:#6366f1;box-shadow:0 0 12px rgba(99,102,241,.5)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:13px;font-weight:500;color:#71717a}
+.nav-links a:hover,.nav-links a.active{color:#e4e4e7}
+.wrap{max-width:980px;margin:0 auto;padding:112px 24px 80px}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:12px;color:#f0b429;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:clamp(36px,6vw,60px);font-weight:800;letter-spacing:-.04em;line-height:1.02;color:#fafafa;margin-bottom:18px}
+.lede{font-size:clamp(17px,2vw,20px);color:#d4d4d8;max-width:680px;margin-bottom:28px}
+.hero-shot{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08);margin:8px 0 18px;background:#1a1230}
+.hero-shot img{width:100%}
+.cap{font-family:'JetBrains Mono',monospace;font-size:12px;color:#71717a;margin-bottom:36px}
+h2{font-size:clamp(22px,3vw,28px);font-weight:750;letter-spacing:-.02em;color:#fafafa;margin:40px 0 12px}
+p{color:#a1a1aa;margin-bottom:16px;font-size:16.5px}
+p strong{color:#e4e4e7;font-weight:650}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 8px}
+.shots figure{margin:0}
+.shots img{width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:#1a1230}
+.shots figcaption{font-family:'JetBrains Mono',monospace;font-size:12px;color:#71717a;margin-top:8px;line-height:1.45}
+.note{margin-top:28px;padding:16px 18px;border-radius:14px;background:rgba(240,180,41,.06);border:1px solid rgba(240,180,41,.18);color:#d6d3d1;font-size:15px}
+.back-home{display:inline-flex;align-items:center;gap:8px;margin-top:36px;font-size:14px;font-weight:500;color:#71717a}
+.back-home:hover{color:#e4e4e7}
+@media(max-width:720px){
+  nav{padding:12px 16px}
+  .nav-links{gap:16px}
+  .wrap{padding:96px 16px 64px}
+  .shots{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo"><span class="dot"></span><a href="/">Jon Tidd</a></div>
+  <div class="nav-links">
+    <a href="/#projects">Projects</a>
+    <a href="/#about">About</a>
+    <a href="/daily-printouts/">Printouts</a>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="kicker">Family project · not public</p>
+  <h1>PokéMath</h1>
+  <p class="lede">A Pokémon battle where the hit only lands if the math is right. Mason taps <strong>5</strong>. Charizard's Fire Spin goes. Blastoise's bar starts to drop.</p>
+
+  <figure class="hero-shot">
+    <img src="shots/question.webp" alt="Mason's Charizard facing the rival's Blastoise. The question is 2 + 3, with 5 highlighted among 4, 5 and 6. Fire Spin is ready for 100 damage. Both HP bars are full.">
+  </figure>
+  <p class="cap">Mason, level 1. Add within 5, three choices. Fire Spin is 100, and Blastoise is printed at 100, so this answer is the whole fight.</p>
+
+  <h2>One tap back into the fight</h2>
+  <p>Play resumes the last kid and the last creature, straight into a battle. Or pick someone off the shelf first. No cards have to be on the table. The creatures are the ones from the pack on the device. The battle itself runs offline.</p>
+  <p>Four attacks sit on big chips. Tap one (or hit Q, W, E, R). Then the question. Choices are a tap, or the keys 1 to 4. Older steps get a number pad: type it and press return. The rival answers its own questions off to the side. You don't see them.</p>
+
+  <div class="shots">
+    <figure>
+      <img src="shots/attack.webp" alt="Charizard's Fire Spin, a stream of fire arcing into Blastoise. Both HP bars are still full.">
+      <figcaption>The attack plays the same on a hit, a glance, or a miss. You don't know which until it lands.</figcaption>
+    </figure>
+    <figure>
+      <img src="shots/ko.webp" alt="Blastoise at 0 HP after a 100 damage hit, knocked back and flashing. Charizard still has 120. Mason's flames are all three lit.">
+      <figcaption>Against the rival they fight at the HP printed on the card. 100 into 100 is a knockout.</figcaption>
+    </figure>
+  </div>
+
+  <h2>The question is the attack</h2>
+  <p>Each boy has a level from 1 to 10, set by a grown-up and left there. Mason starts at the bottom: counting and adding within 5, always multiple choice, read aloud. Miles is up where the facts turn into multiply and divide. Inside a level, a staircase of small steps decides the actual question, and it moves when the answers say it should.</p>
+  <p>Once the numbers on the card fit the step he's on, the question <strong>is</strong> the attack. Double it for a weakness. How much HP is left after this hit. How many more to knock it out. How many energy symbols are on the cost. If a template doesn't fit, he gets an ordinary question from the same step. Nothing below his level sneaks in to make it easy.</p>
+  <p>A wrong answer doesn't just buzz. A short lesson steps through, one line at a time, and the lines use <strong>the numbers in front of him</strong> ("Put 8 in the ten-frame," not "put the bigger number"). Then it's his turn again. Press and hold the corner button and a grown-up can nudge that step easier or harder, or lock it. Times tables is its own mode when someone wants nothing but the facts.</p>
+
+  <h2>After the battle</h2>
+  <p>Done, or Again. Against the rival, Done goes through <strong>Power up</strong>: four to six more questions, and every right answer powers the creature up. Two players on one screen skip that and go home. They also get a fair-match HP, worked out when both creatures are chosen, so a huge card doesn't end a brother's fight in one hit. A rematch keeps that HP. New creatures get a new one.</p>
+  <figure class="hero-shot">
+    <img src="shots/win.webp" alt="You won, for Mason. Charizard still at 120 with three flames. Blastoise is fainted at 0.">
+  </figure>
+  <p class="cap">A win against the rival. Stars are a count of answers. They are never spent, and they never change HP or damage.</p>
+  <p>Right answers light flames, up to three, and the stars you earn match the flames that are lit. Get one wrong and the flames go out. The stars stay. Nothing resets them for skipping a day. There's no shop. A best streak is remembered. An optional speed bar can be turned on per kid. It doesn't run unless a grown-up asks for it.</p>
+
+  <p class="note">The paper missions, the gym sheets and the weekly class newsletter, are a different project. They live at <a href="/daily-printouts/">Daily printouts</a>.</p>
+
+  <a href="/#projects" class="back-home">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+    Back to projects
+  </a>
+</main>
+</body>
+</html>

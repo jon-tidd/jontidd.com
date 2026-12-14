@@ -660,9 +660,17 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
 .card-math .proj-label{color:#60a5fa;background:rgba(96,165,250,.07);border-color:rgba(96,165,250,.22)}
 .card-math h3{color:#cfe3fd}
 .card-math .card-status{color:#60a5fa}
+.card-math .card-link{color:#60a5fa}
 .card-math .card-header{background:linear-gradient(180deg,rgba(96,165,250,.06) 0%,rgba(96,165,250,.02) 70%,transparent 100%)}
 .card-math .card-media{border-top:none}
 .card-math .card-media img{width:100%;height:100%;object-fit:contain;background:#fff;object-position:center;display:block}
+.card-poke .proj-label{color:#f0b429;background:rgba(240,180,41,.08);border-color:rgba(240,180,41,.24)}
+.card-poke h3{color:#ffe7c2}
+.card-poke .card-status{color:#f0b429}
+.card-poke .card-link{color:#f0b429}
+.card-poke .card-header{background:linear-gradient(180deg,rgba(240,180,41,.07) 0%,rgba(240,180,41,.02) 70%,transparent 100%)}
+.card-poke .card-media{border-top:none}
+.card-poke .card-media img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .math-ph{height:100%;display:flex;align-items:center;justify-content:center;gap:18px;
   font-family:'JetBrains Mono',monospace;font-size:44px;font-weight:500;color:rgba(96,165,250,.35);
   background:radial-gradient(ellipse at 50% 0%,rgba(96,165,250,.08),transparent 70%),linear-gradient(180deg,#0b0d14,#0a0b10)}
@@ -764,8 +772,8 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       </div>
     </a>
 
-    <!-- ═══ PokéMath (private) ═══ -->
-    <article class="project-card card-math no-link" data-reveal data-delay="2" data-tilt>
+    <!-- ═══ PokéMath ═══ -->
+    <a href="/pokemath/" target="_blank" class="project-card card-poke" data-reveal data-delay="2" data-tilt>
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
@@ -777,23 +785,64 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
         </div>
       </div>
       <div class="card-media">
-        <img src="images/cards/pokemath-1.png" alt="Trainer Mason's Gym Challenge sheet: 17 + 17, 21 + 21, 23 + 24, 27 + 27" loading="lazy">
+        <div class="cc" data-carousel>
+          <div class="cc-slides">
+            <img class="cc-slide is-active" src="/pokemath/shots/question.webp" alt="Mason answering 2 + 3 while Charizard faces Blastoise, Fire Spin ready for 100" loading="lazy">
+            <img class="cc-slide" src="/pokemath/shots/attack.webp" alt="Charizard's Fire Spin arcing into Blastoise, both HP bars still full" loading="lazy">
+            <img class="cc-slide" src="/pokemath/shots/win.webp" alt="You won. Charizard at 120 HP, Blastoise fainted at 0" loading="lazy">
+          </div>
+          <div class="cc-dots">
+            <button type="button" class="cc-dot is-active" aria-label="The math question"></button>
+            <button type="button" class="cc-dot" aria-label="Fire Spin"></button>
+            <button type="button" class="cc-dot" aria-label="The win"></button>
+          </div>
+        </div>
       </div>
       <div class="card-body">
-        <p class="desc">Daily <strong>Pokémon missions</strong> for two trainers: crack a <strong>Who's That Pokémon?</strong> mystery, battle a <strong>Gym Challenge</strong>, color in your badge. The fun is the hook. Underneath, it's a coach that <strong>learns every week</strong>.</p>
+        <p class="desc">A Pokémon battle where the hit only lands if the math is right. Tap <strong>Fire Spin</strong>, answer <strong>2 + 3</strong>, and Charizard actually throws it. Miss, and a short lesson walks the numbers before you get another try.</p>
         <div class="card-tech">
-          Aligned to the <strong>kindergarten &amp; 2nd-grade curriculum</strong> · reads the <strong>weekly class newsletter</strong> and pulls that week's lessons into the challenges · <strong>photos of finished sheets</strong> show what they got right and wrong · then it <strong>throttles difficulty and question count</strong> up or down each week to accelerate learning.
+          Mason and Miles, each on their own step of a <strong>1–10 ladder</strong> · the question can be the attack itself, using the <strong>HP and damage on the card</strong> · <strong>Power up</strong> between battles · <strong>stars and flames</strong> that never change a fight. The paper missions moved to <strong>Daily printouts</strong>.
         </div>
-        <span class="card-meta">Family project · private</span>
+        <span class="card-link">
+          See a battle
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
       </div>
-    </article>
+    </a>
+
+    <!-- ═══ Daily printouts ═══ -->
+    <a href="/daily-printouts/" target="_blank" class="project-card card-math" data-reveal data-delay="1" data-tilt>
+      <div class="card-sheen"></div>
+      <div class="card-border"></div>
+      <div class="card-header">
+        <span class="proj-label">Project #3</span>
+        <div class="card-question">"What if this week's math homework looked like a Pokémon mission they'd finish before breakfast?"</div>
+        <div class="card-title-row">
+          <h3>Daily printouts</h3>
+          <span class="card-status"><span class="card-status-dot"></span>Family project · on paper</span>
+        </div>
+      </div>
+      <div class="card-media">
+        <img src="images/cards/printouts-1.png" alt="Trainer Mason's Gym Challenge sheet: 17 + 17, 21 + 21, 23 + 24, 27 + 27" loading="lazy">
+      </div>
+      <div class="card-body">
+        <p class="desc">Daily <strong>Pokémon missions</strong> for two trainers, on paper: crack a <strong>Who's That Pokémon?</strong> mystery, battle a <strong>Gym Challenge</strong>, color in your badge. The fun is the hook. Underneath, it's a coach that <strong>learns every week</strong>.</p>
+        <div class="card-tech">
+          Aligned to the <strong>kindergarten &amp; 2nd-grade curriculum</strong> · reads the <strong>weekly class newsletter</strong> and pulls that week's lessons into the challenges · <strong>photos of finished sheets</strong> show what they got right and wrong · then it <strong>turns difficulty and question count</strong> up or down each week.
+        </div>
+        <span class="card-link">
+          See a sheet
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
+      </div>
+    </a>
 
     <!-- ═══ Bedtime Virtues ═══ -->
     <a href="https://virtueforge.vercel.app" target="_blank" class="project-card card-virtues" data-reveal data-delay="1" data-tilt>
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #3</span>
+        <span class="proj-label">Project #4</span>
         <div class="card-question">"What if bedtime stories could actually build character, not just entertain?"</div>
         <div class="card-title-row">
           <h3>Bedtime Virtues</h3>
@@ -829,7 +878,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #4</span>
+        <span class="proj-label">Project #5</span>
         <div class="card-question">"What if you could map an entire mind (every podcast, every YouTube video, every written word) and then talk to it?"</div>
         <h3>The Rudyard Library</h3>
       </div>
@@ -854,7 +903,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #5</span>
+        <span class="proj-label">Project #6</span>
         <div class="card-question">"Can I train a model to find an ancient civilization on Mars?"</div>
         <div class="card-title-row">
           <h3>Mars Search</h3>
@@ -892,7 +941,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #6</span>
+        <span class="proj-label">Project #7</span>
         <div class="card-question">"Can a fantasy football novice automate his way to championship glory?"</div>
         <div class="card-title-row">
           <h3>Fantasy Engine</h3>
@@ -923,7 +972,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #7</span>
+        <span class="proj-label">Project #8</span>
         <div class="card-question">"What if a family's whole history, one hundred thousand years of it, could live on one beautiful, readable website?"</div>
         <div class="card-title-row">
           <h3>The Tidd Family History</h3>
@@ -958,7 +1007,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #8</span>
+        <span class="proj-label">Project #9</span>
         <div class="card-question">"What does it actually take to shave 14 strokes off your game in a single summer?"</div>
         <div class="card-title-row">
           <h3>The Tiger Method</h3>
@@ -993,7 +1042,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #9</span>
+        <span class="proj-label">Project #10</span>
         <div class="card-question">"What if a startup's whole operating plan ran itself, notes, owners and follow-ups updating live after every call?"</div>
         <div class="card-title-row">
           <h3>Startup Battleplan</h3>
@@ -1017,7 +1066,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #10</span>
+        <span class="proj-label">Project #11</span>
         <div class="card-question">"What if you could screen thousands of real-world sites and have an engine tell you exactly which ones to pursue first?"</div>
         <div class="card-title-row">
           <h3>Site Screener</h3>
@@ -1053,7 +1102,7 @@ footer p{font-size:12px;color:#3f3f46;font-family:'JetBrains Mono',monospace}
       <div class="card-sheen"></div>
       <div class="card-border"></div>
       <div class="card-header">
-        <span class="proj-label">Project #11</span>
+        <span class="proj-label">Project #12</span>
         <div class="card-question">"At a 600-person family camp, how do you find the handful of families you'll genuinely click with?"</div>
         <div class="card-title-row">
           <h3>Tyler Place Connections</h3>
