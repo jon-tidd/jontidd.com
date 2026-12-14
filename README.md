@@ -16,6 +16,8 @@ Two kinds of things live at jontidd.com: **pages** that are folders in this repo
 | `/battleplan`, `/projectplan` | Nova Plan | [`jon-tidd/nova-plan`](https://github.com/jon-tidd/nova-plan) | `nova-plan` → rewrite |
 | `/GSI` (also `/gsi`), `/GSI/rules/` | Grad School Invitational trip dossier and its Rules Committee wager page (unlisted, `noindex`; live voting runs on the claude.ai copy) | this repo, `GSI/` | jontidd-homepage |
 | `/spotify/` | What would Jon listen to? music and podcast pages (`/listen` redirects here) | this repo, `spotify/` | jontidd-homepage |
+| `/pokemath/` | PokéMath write-up: the battle game (the engine is [`jon-tidd/pokemath`](https://github.com/jon-tidd/pokemath), private) | this repo, `pokemath/` | jontidd-homepage |
+| `/daily-printouts/` | Daily curriculum printouts for the same two trainers | this repo, `daily-printouts/` | jontidd-homepage |
 | `/tiger/`, `/tylerplace/`, `/writing/`, `/familyhistory/`, `/MRIReport/`, `/japan/` | Static pages (`/japan/` is a private trip planner, `noindex`) | this repo | jontidd-homepage |
 
 Rule of thumb: a static page you alone edit is a folder here. Anything with an API, secrets, a database, or other people editing it gets its own repo and Vercel project and a rewrite here.

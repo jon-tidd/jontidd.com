@@ -9,7 +9,9 @@
     { "source": "/spotify", "destination": "/spotify/", "permanent": true },
     { "source": "/listen", "destination": "/spotify/", "permanent": true },
     { "source": "/listen/(.*)", "destination": "/spotify/$1", "permanent": true },
-    { "source": "/japan", "destination": "/japan/", "permanent": true }
+    { "source": "/japan", "destination": "/japan/", "permanent": true },
+    { "source": "/pokemath", "destination": "/pokemath/", "permanent": true },
+    { "source": "/daily-printouts", "destination": "/daily-printouts/", "permanent": true }
   ],
   "headers": [
     {
